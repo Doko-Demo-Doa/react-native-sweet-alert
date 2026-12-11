@@ -41,6 +41,16 @@ npm install react-native-sweet-alert
 
 Autolinking handles the rest - no manual bridging headers, no `AndroidManifest.xml` edits.
 
+### Swift Package Manager
+
+The iOS SweetAlert UI can also be added to a native iOS app with Swift Package Manager. In Xcode, choose **File > Add Package Dependencies...** and enter:
+
+```text
+https://github.com/Doko-Demo-Doa/react-native-sweet-alert.git
+```
+
+Select the `SweetAlert` product. This package exposes the native Swift alert implementation; React Native apps should install the npm package above so React Native can configure the TurboModule.
+
 ## Usage
 
 ```js
