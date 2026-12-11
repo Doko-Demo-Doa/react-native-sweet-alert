@@ -38,13 +38,14 @@ overrides:
   browserslist: 4.28.7
   compression: 1.8.2
   fast-xml-parser: 5.12.1
-  glob: 14.0.2
+  glob: 14.0.9
   joi: 17.13.9
   js-yaml: 4.3.2
   launch-editor: 2.14.2
-  minimatch: 11.0.1
+  minimatch: 11.0.12
   qs: 6.16.1
   shell-quote: 1.11.0
   test-exclude: 8.0.0
   tinypool: 2.1.2
   undici: 7.30.1
+  ws@6: 6.2.8
